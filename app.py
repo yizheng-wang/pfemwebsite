@@ -521,30 +521,26 @@ method_cols = st.columns(3, gap="small")
 method_cards = [
     (
         "01",
-        "X",
-        "Encode the problem",
+       "Encode the problem",
         "Coordinates, irregular geometry, material parameters and boundary conditions are represented together on the computational mesh.",
     ),
     (
         "02",
-        "φ",
         "Pretrain with physics",
         "Finite element shape functions provide explicit spatial derivatives for physics-informed optimization without labeled displacement fields.",
     ),
     (
         "03",
-        "→",
         "Warm-start the solver",
         "The neural prediction supplies a strong initial field to FEM or Newton iterations, which recover the final high-accuracy solution.",
     ),
 ]
-for col, (number, symbol, title, copy) in zip(method_cols, method_cards):
+for col, (number,  title, copy) in zip(method_cols, method_cards):
     with col:
         st.markdown(
             f"""
 <article class="pfem-method-card">
   <span class="num">{number}</span>
-  <div class="icon">{symbol}</div>
   <h3>{title}</h3>
   <p>{copy}</p>
 </article>
