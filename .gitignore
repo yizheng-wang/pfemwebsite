@@ -1,0 +1,10 @@
+# Source repositories used to assemble the project website
+/PFEM/
+/yizheng-wang.github.io/
+
+# Local visual QA output
+/.preview/
+
+# Python cache
+__pycache__/
+*.py[cod]
